@@ -7,9 +7,16 @@ read B
 echo "mantıksal operatör için bir değer gir(1-&&, 2-|| , 3-!)"
 read C
 
-if[C -eq '1'];then
-   echo (A && B)
-elif[C -eq '2'];then
-   echo (A || B)
-if[C -eq '3'];then
-   ????????
+if[c -eq '1'];then
+        echo(A&&B)
+elif[c -eq'2'];then
+        echo(A||B)
+elif[c -eq'3'];then
+       echo"islem sec:1-and 2-or 3-sayi1 4-sayi2"        
+       read kk 
+elif [ $$k -eq '3'];then
+        echo $((!a))
+elif [$kk -eq '4'];then
+        echo  $((!b))
+fi
+fi
