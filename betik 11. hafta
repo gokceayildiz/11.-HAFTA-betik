@@ -1,0 +1,31 @@
+Gökçe Aleyna Yıldız
+
+echo "isminizi girin"
+read  isim
+echo "yaşınızı girin"
+read yas
+
+
+  GNU nano 7.2                                                            hesapmakinesi.sh                                                                     
+ echo "birinci sayiyi gir"
+read sayi1
+echo "ikinci sayiyi giriniz"
+read sayi2
+echo "yapmak istediginiz islemi seciniz -1 toplama  -2 cikarma -3 carpma -4 bolme"
+read islem
+ 
+if [ "$islem" -eq 1 ]; then 
+        sonuc=$((sayi1 + sayi2))
+        echo"sonuc: $sonuc"
+elif [ "$islem" -eq 2 ]; then
+        sonuc=$((sayi1 - sayi2 ))
+        echo"sonuc: $sonuc"
+elif [ "$islem" -eq 3 ]; then
+        sonuc=$((sayi1 * sayi2))
+        echo"sonuc: $sonuc"
+elif [ "$islem" -eq 4 ]; then
+        sonuc=$((sayi1 / sayi2))
+        echo "sonuc: $sonuc"
+else
+        echo "hatali islem"
+fi

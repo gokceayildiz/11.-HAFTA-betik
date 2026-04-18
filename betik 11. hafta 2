@@ -1,0 +1,15 @@
+Gökçe Aleyna Yıldız
+
+echo "A için bir değer gir(0-1)"
+read A
+echo "B için bir deger gir(0-1)"
+read B
+echo "mantıksal operatör için bir değer gir(1-&&, 2-|| , 3-!)"
+read C
+
+if[C -eq '1'];then
+   echo (A && B)
+elif[C -eq '2'];then
+   echo (A || B)
+if[C -eq '3'];then
+   ????????
